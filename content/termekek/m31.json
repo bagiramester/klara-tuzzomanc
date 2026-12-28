@@ -1,18 +1,18 @@
 {
-  "id": "m31",
-  "name": "Sötét-világoskék medál",
-  "category": "medalok",
-  "price": 5000,
-  "description": "Domborított kerek medál sötét és világoskék árnyalatokkal.",
   "longDescription": "Kézzel fűrészelt és domborított kerek vörösréz medál sötét és világoskék ékszerzománc árnyalatokkal. Friss, tengerinspirálta darab.",
-  "image": "/attached_assets/termekek/M31.jpg",
   "size": "29 mm átmérő",
-  "materialDetail": "Vörösréz, ékszerzománc",
-  "technique": "Fűrészelt, domborított",
+  "price": 5000,
+  "name": "Sötét-világoskék medál",
+  "featured": false,
   "colors": [
     "Sötétkék",
     "Világoskék"
   ],
-  "featured": false,
-  "sold": false
+  "technique": "Fűrészelt, domborított",
+  "sold": true,
+  "materialDetail": "Vörösréz, ékszerzománc",
+  "id": "m31",
+  "image": "/attached_assets/termekek/M31.jpg",
+  "description": "Domborított kerek medál sötét és világoskék árnyalatokkal.",
+  "category": "medalok"
 }
