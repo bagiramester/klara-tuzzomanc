@@ -1,18 +1,18 @@
 {
-  "id": "f21",
-  "name": "Smaragdzöld-kobaltkék karika fülbevaló",
-  "category": "fulbevalok",
-  "price": 6500,
-  "description": "Kis karika forma smaragdzöld és kobaltkék ékszerzománccal.",
   "longDescription": "Kis karika formájú fülbevaló vörösréz alapon, smaragdzöld és kobaltkék ékszerzománccal. Antiallergén akasztóval.",
-  "image": "/attached_assets/termekek/F21.jpg",
   "size": "25 mm",
-  "materialDetail": "Vörösréz, ékszerzománc",
-  "technique": "",
+  "price": 6500,
+  "name": "Smaragdzöld-kobaltkék karika fülbevaló",
+  "featured": false,
   "colors": [
     "Smaragdzöld",
     "Kobaltkék"
   ],
-  "featured": false,
-  "sold": false
+  "technique": "",
+  "sold": true,
+  "materialDetail": "Vörösréz, ékszerzománc",
+  "id": "f21",
+  "image": "/attached_assets/termekek/F21.jpg",
+  "description": "Kis karika forma smaragdzöld és kobaltkék ékszerzománccal.",
+  "category": "fulbevalok"
 }
