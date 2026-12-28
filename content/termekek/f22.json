@@ -1,18 +1,18 @@
 {
-  "id": "f22",
-  "name": "Éjkék-arany karika fülbevaló",
-  "category": "fulbevalok",
-  "price": 6500,
-  "description": "Kis karikaforma mély éjkék és arany ékszerzománccal.",
   "longDescription": "Kis karika formájú fülbevaló vörösréz alapon, mély éjkék és arany ékszerzománccal. Antiallergén akasztóval.",
-  "image": "/attached_assets/termekek/F22.jpg",
   "size": "25 mm",
-  "materialDetail": "Vörösréz, ékszerzománc",
-  "technique": "",
+  "price": 6500,
+  "name": "Éjkék-arany karika fülbevaló",
+  "featured": false,
   "colors": [
     "Éjkék",
     "Arany"
   ],
-  "featured": false,
-  "sold": false
+  "technique": "",
+  "sold": true,
+  "materialDetail": "Vörösréz, ékszerzománc",
+  "id": "f22",
+  "image": "/attached_assets/termekek/F22.jpg",
+  "description": "Kis karikaforma mély éjkék és arany ékszerzománccal.",
+  "category": "fulbevalok"
 }
