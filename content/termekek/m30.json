@@ -1,17 +1,17 @@
 {
-  "id": "m30",
-  "name": "Smaragd zöld",
-  "category": "medalok",
-  "price": 6000,
-  "description": "Domborított kerek medál mély smaragd zöld árnyalattal.",
   "longDescription": "Kézzel fűrészelt és domborított kerek vörösréz medál mély smaragd zöld ékszerzománc bevonattal. Elegáns, gazdag színvilág.",
-  "image": "/attached_assets/termekek/M30.jpg",
   "size": "29 mm átmérő",
-  "materialDetail": "Vörösréz, ékszerzománc",
-  "technique": "Fűrészelt, domborított",
+  "price": 6000,
+  "name": "Smaragd zöld",
+  "featured": false,
   "colors": [
     "Smaragd zöld"
   ],
-  "featured": false,
-  "sold": false
+  "technique": "Fűrészelt, domborított",
+  "sold": true,
+  "materialDetail": "Vörösréz, ékszerzománc",
+  "id": "m30",
+  "image": "/attached_assets/termekek/M30.jpg",
+  "description": "Domborított kerek medál mély smaragd zöld árnyalattal.",
+  "category": "medalok"
 }
