@@ -1,18 +1,18 @@
 {
-  "id": "m6-biloba",
-  "name": "Erdőmély ginkgo medál",
-  "category": "medalok",
-  "price": 5700,
-  "description": "Sötétzöld levél aranyló erezettel — erdei csend.",
   "longDescription": "Fűrészelt biloba levél medál vörösréz alapon, arany és sötétzöld iszapzománccal. Karakteres, nagyobb méretű darab.",
-  "image": "/attached_assets/termekek/M6_biloba.jpg",
   "size": "35×48 mm",
-  "materialDetail": "Vörösréz, iszapzománc",
-  "technique": "Fűrészelt",
+  "price": 5700,
+  "name": "Erdőmély ginkgo medál",
+  "featured": false,
   "colors": [
     "Arany",
     "Sötétzöld"
   ],
-  "featured": false,
-  "sold": false
+  "technique": "Fűrészelt",
+  "sold": true,
+  "materialDetail": "Vörösréz, iszapzománc",
+  "id": "m6-biloba",
+  "image": "/attached_assets/termekek/M6_biloba.jpg",
+  "description": "Sötétzöld levél aranyló erezettel — erdei csend.",
+  "category": "medalok"
 }
